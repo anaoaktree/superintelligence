@@ -1,0 +1,20 @@
+{
+  "name": "superintelligence",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:22027/git/anaoaktree/superintelligence"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "inkjs": "^2.3.2",
+    "inklecate-wasm": "^1.0.13"
+  }
+}
