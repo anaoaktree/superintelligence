@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Test files
+test.ink
+test.js
+compile_test.js
+
+# Temporary compilation scripts (keep compile_debug.js only)
+compile.js
+compile2.js
+compile3.js
