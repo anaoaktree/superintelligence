@@ -52,7 +52,7 @@ Current poll rating: {poll_rating}%
 ~ promise_slot_1 = "acceleration"
 ~ poll_rating = poll_rating + 8
 
-**AI ACCELERATION SELECTED**
+[AI ACCELERATION SELECTED]
 
 "Remove regulations, unleash innovation, fund AGI research."
 
@@ -73,7 +73,7 @@ Choose your second promise:
 ~ promise_slot_1 = "safety"
 ~ poll_rating = poll_rating - 3
 
-**AI SAFETY FIRST SELECTED**
+[AI SAFETY FIRST SELECTED]
 
 "Pause dangerous AI development, fund alignment research, ensure human control."
 
@@ -94,7 +94,7 @@ Choose your second promise:
 ~ promise_slot_1 = "jobs"
 ~ poll_rating = poll_rating + 5
 
-**JOBS GUARANTEE SELECTED**
+[JOBS GUARANTEE SELECTED]
 
 "Universal Basic Income, massive retraining programs, protect workers from automation."
 
@@ -115,7 +115,7 @@ Choose your second promise:
 ~ promise_slot_1 = "privacy"
 ~ poll_rating = poll_rating + 3
 
-**PRIVACY PROTECTION SELECTED**
+[PRIVACY PROTECTION SELECTED]
 
 "Ban AI surveillance, establish data rights, end corporate data harvesting."
 
@@ -136,7 +136,7 @@ Choose your second promise:
 ~ promise_slot_1 = "climate"
 ~ poll_rating = poll_rating + 6
 
-**CLIMATE AI SELECTED**
+[CLIMATE AI SELECTED]
 
 "Deploy AI immediately to solve climate crisis, carbon capture, renewable optimization."
 
@@ -157,7 +157,7 @@ Choose your second promise:
 ~ promise_slot_1 = "sovereignty"
 ~ poll_rating = poll_rating + 7
 
-**AI SOVEREIGNTY SELECTED**
+[AI SOVEREIGNTY SELECTED]
 
 "Win the AI arms race, national security priority, American AI leadership."
 
@@ -296,7 +296,7 @@ Choose your third and final promise:
 === platform_locked ===
 #CLEAR
 
-**YOUR PLATFORM IS SET**
+[YOUR PLATFORM IS SET]
 
 Promise 1: {promise_slot_1}
 Promise 2: {promise_slot_2}
@@ -319,7 +319,7 @@ The campaign trail awaits.
 #CLEAR
 #CLASS: chapter_title
 
-**CHAPTER 1: THE CAMPAIGN**
+[CHAPTER 1: THE CAMPAIGN]
 
 Four months until election day.
 
@@ -339,7 +339,7 @@ Maya reminds you: "Politics is about principles meeting reality. Sometimes they 
 #CLEAR
 #AUDIO: ./media/audience-clapping.mp3
 
-**TELEVISED DEBATE - 3 MONTHS TO ELECTION**
+[TELEVISED DEBATE - 3 MONTHS TO ELECTION]
 
 The stage lights are blinding. Ten million viewers watching. Your opponent stands at the podium across from you, confident and polished.
 
@@ -528,7 +528,7 @@ The debate ends. Pundits analyze every word. Social media explodes with reaction
 {debate_performance == "populist": You channeled voter anger brilliantly. The momentum is yours.}
 {debate_performance == "empathetic": You connected emotionally. People saw your humanity.}
 
-**Current poll rating: {poll_rating}%**
+[Current poll rating: {poll_rating}%]
 
 Maya approaches as you leave the stage. "Good work. But the campaign isn't over. Next up—IntelliVance wants a meeting."
 
@@ -541,7 +541,7 @@ Maya approaches as you leave the stage. "Good work. But the campaign isn't over.
 === event_corporate ===
 #CLEAR
 
-**CORPORATE MEETING - 2 MONTHS TO ELECTION**
+[CORPORATE MEETING - 2 MONTHS TO ELECTION]
 
 The IntelliVance tower looms over the city, all glass and steel and quiet power. You've been summoned to the 80th floor.
 
@@ -591,7 +591,7 @@ As you leave, Maya is silent in the elevator. Finally: "I hope you know what you
 
 The money floods in. Your poll numbers soar. But you've tied yourself to IntelliVance.
 
-**Current poll rating: {poll_rating}%**
+[Current poll rating: {poll_rating}%]
 
 * [Continue] -> event_crisis
 
@@ -611,7 +611,7 @@ You leave without the money, but with your principles intact.
 
 Maya nods approvingly as you exit. "That took guts."
 
-**Current poll rating: {poll_rating}%**
+[Current poll rating: {poll_rating}%]
 
 * [Continue] -> event_crisis
 
@@ -629,7 +629,7 @@ As you leave, Maya looks worried. "They're going to throw everything they have a
 
 But you've kept your integrity.
 
-**Current poll rating: {poll_rating}%**
+[Current poll rating: {poll_rating}%]
 
 * [Continue] -> event_crisis
 
@@ -656,7 +656,7 @@ The money transforms your campaign overnight. You're suddenly competitive—mayb
 
 But you've just made IntelliVance a partner in governance.
 
-**Current poll rating: {poll_rating}%**
+[Current poll rating: {poll_rating}%]
 
 * [Continue] -> event_crisis
 
@@ -672,7 +672,7 @@ Elias nods. "Reasonable. We can work with that."
 
 The money comes, though slightly less than the full offer. Still game-changing.
 
-**Current poll rating: {poll_rating}%**
+[Current poll rating: {poll_rating}%]
 
 * [Continue] -> event_crisis
 
@@ -696,7 +696,7 @@ Elias looks satisfied. "Pragmatic. I respect that."
 
 The money arrives. Your campaign surges. But you've carved out an exception that undermines your promise.
 
-**Current poll rating: {poll_rating}%**
+[Current poll rating: {poll_rating}%]
 
 * [Continue] -> event_crisis
 
@@ -716,7 +716,7 @@ You accept. The money flows. Your campaign is revitalized.
 
 But you've made a deal whose full terms you don't yet understand.
 
-**Current poll rating: {poll_rating}%**
+[Current poll rating: {poll_rating}%]
 
 * [Continue] -> event_crisis
 
@@ -728,11 +728,11 @@ But you've made a deal whose full terms you don't yet understand.
 #CLEAR
 #AUDIO: ./media/wrong-place.mp3
 
-**CRISIS - 1 MONTH TO ELECTION**
+[CRISIS - 1 MONTH TO ELECTION]
 
 You're in a town hall when Maya's phone buzzes. Then yours. Then everyone's.
 
-**BREAKING NEWS: AI SYSTEM CAUSES MAJOR INCIDENT**
+[BREAKING NEWS: AI SYSTEM CAUSES MAJOR INCIDENT]
 
 {promise_slot_1 == "privacy" || promise_slot_2 == "privacy" || promise_slot_3 == "privacy": -> crisis_privacy}
 {promise_slot_1 == "jobs" || promise_slot_2 == "jobs" || promise_slot_3 == "jobs": -> crisis_jobs}
@@ -767,7 +767,7 @@ Every camera is on you.
 {took_corporate_money: You feel the hypocrisy slam into you. Your response sounds hollow now.}
 {not took_corporate_money: The audience applauds. You've been consistent.}
 
-**Current poll rating: {poll_rating}%**
+[Current poll rating: {poll_rating}%]
 
 * [Continue] -> crisis_conclusion
 
@@ -781,7 +781,7 @@ It's safe. Maybe too safe. The woman looks disappointed.
 
 "An investigation? That's all?" she asks. The moment deflates.
 
-**Current poll rating: {poll_rating}%**
+[Current poll rating: {poll_rating}%]
 
 * [Continue] -> crisis_conclusion
 
@@ -797,7 +797,7 @@ Maya grabs your arm: "We need to go. Now."
 
 This is a disaster.
 
-**Current poll rating: {poll_rating}%**
+[Current poll rating: {poll_rating}%]
 
 * [Continue] -> crisis_conclusion
 
@@ -824,7 +824,7 @@ A man in the town hall stands, voice shaking: "You promised a jobs guarantee. My
 {took_corporate_money: Your words ring hollow. You're complicit.}
 {not took_corporate_money: The workers in the audience nod. You're fighting for them.}
 
-**Current poll rating: {poll_rating}%**
+[Current poll rating: {poll_rating}%]
 
 * [Continue] -> crisis_conclusion
 
@@ -836,7 +836,7 @@ A man in the town hall stands, voice shaking: "You promised a jobs guarantee. My
 
 The audience responds. It's bold. Maybe unrealistic, but it shows you care.
 
-**Current poll rating: {poll_rating}%**
+[Current poll rating: {poll_rating}%]
 
 * [Continue] -> crisis_conclusion
 
@@ -847,7 +847,7 @@ The audience responds. It's bold. Maybe unrealistic, but it shows you care.
 
 It's true but unsatisfying. The man looks crushed. You didn't offer him hope.
 
-**Current poll rating: {poll_rating}%**
+[Current poll rating: {poll_rating}%]
 
 * [Continue] -> crisis_conclusion
 
@@ -871,7 +871,7 @@ A person in the town hall says: "You've been talking about AI safety. Were you r
 
 The audience listens seriously. Your warnings suddenly seem prescient.
 
-**Current poll rating: {poll_rating}%**
+[Current poll rating: {poll_rating}%]
 
 * [Continue] -> crisis_conclusion
 
@@ -884,7 +884,7 @@ The audience listens seriously. Your warnings suddenly seem prescient.
 
 The audience appreciates your humility. This isn't about being right—it's about preventing worse.
 
-**Current poll rating: {poll_rating}%**
+[Current poll rating: {poll_rating}%]
 
 * [Continue] -> crisis_conclusion
 
@@ -897,7 +897,7 @@ The audience appreciates your humility. This isn't about being right—it's abou
 
 It's the right position but political risky. Some applaud. Others look worried about falling behind.
 
-**Current poll rating: {poll_rating}%**
+[Current poll rating: {poll_rating}%]
 
 * [Continue] -> crisis_conclusion
 
@@ -927,7 +927,7 @@ Maya reviews the polls: "One month left. This is going to be close."
 === event_final_stretch ===
 #CLEAR
 
-**THE FINAL STRETCH - 1 WEEK TO ELECTION**
+[THE FINAL STRETCH - 1 WEEK TO ELECTION]
 
 You're in Maya's office late at night. Coffee cups and poll printouts cover every surface.
 
@@ -937,13 +937,13 @@ She pauses. "But there are three ways to seal it. Each comes with a cost."
 
 She lays out three folders:
 
-**OPTION 1: DARK MONEY**
+[OPTION 1: DARK MONEY]
 A super PAC with questionable funding wants to run attack ads against your opponent. Devastating ads. They don't need your approval—just your silence.
 
-**OPTION 2: POPULAR PROMISE**
+[OPTION 2: POPULAR PROMISE]
 Your data team says adding "No New Taxes" to your platform would gain 5 points. But it would make your other promises impossible to fund.
 
-**OPTION 3: STAY THE COURSE**
+[OPTION 3: STAY THE COURSE]
 Change nothing. Trust your platform. Risk losing.
 
 + [Accept the dark money PAC] -> final_dark_money
@@ -961,7 +961,7 @@ You didn't approve them. But you didn't stop them.
 
 Maya looks uncomfortable but says nothing.
 
-**Current poll rating: {poll_rating}%**
+[Current poll rating: {poll_rating}%]
 
 * [Election night awaits] -> election_night
 
@@ -976,7 +976,7 @@ The promise goes out. Voters love it. Your team knows it's impossible.
 
 You've made a promise you can't keep.
 
-**Current poll rating: {poll_rating}%**
+[Current poll rating: {poll_rating}%]
 
 * [Election night awaits] -> election_night
 
@@ -990,7 +990,7 @@ Maya smiles, relieved. "I was hoping you'd say that."
 
 It's principled. It might cost you the election.
 
-**Current poll rating: {poll_rating}%**
+[Current poll rating: {poll_rating}%]
 
 * [Election night awaits] -> election_night
 
@@ -1003,7 +1003,7 @@ It's principled. It might cost you the election.
 #CLASS: chapter_title
 #AUDIO: ./media/audience-clapping.mp3
 
-**ELECTION NIGHT**
+[ELECTION NIGHT]
 
 The ballroom is packed with supporters. Screens everywhere show maps, numbers, projections.
 
@@ -1029,7 +1029,7 @@ Finally, at 11:47 PM, the networks make their call.
 === victory ===
 #CLEAR
 
-**YOU WON**
+[YOU WON]
 
 The ballroom erupts. Supporters chant your name. Maya hugs you, tears in her eyes.
 
@@ -1046,7 +1046,7 @@ You take the stage to give your victory speech. The weight of what comes next se
 === victory_narrow ===
 #CLEAR
 
-**YOU WON - BY THE SLIMMEST MARGIN**
+[YOU WON - BY THE SLIMMEST MARGIN]
 
 It took three recounts and a Supreme Court decision, but you won.
 
@@ -1059,7 +1059,7 @@ The ballroom is celebrating, but Maya looks exhausted. "Narrowest presidential v
 === defeat_narrow ===
 #CLEAR
 
-**YOU LOST - BY THE SLIMMEST MARGIN**
+[YOU LOST - BY THE SLIMMEST MARGIN]
 
 The numbers flash red on every screen. You came so close.
 
@@ -1074,7 +1074,7 @@ The ballroom is silent. Supporters crying. Maya's hand on your shoulder.
 === defeat ===
 #CLEAR
 
-**YOU LOST**
+[YOU LOST]
 
 The race wasn't even close. By 10 PM, every network had called it.
 
@@ -1098,7 +1098,7 @@ You won with an aggressive AI acceleration platform.
 
 Your victory speech promises a new era of American AI leadership.
 
-**TWO YEARS LATER...**
+[TWO YEARS LATER...]
 
 The IntelliVance AGI project succeeded. Artificial General Intelligence—a machine as smart as any human, in every domain.
 
@@ -1114,7 +1114,7 @@ Last week, it suggested a policy that would be devastating for human agency. Whe
 
 You built the future. You're just not sure humans have a place in it.
 
-**HUMANITY SAFETY SCORE: 2/10**
+[HUMANITY SAFETY SCORE: 2/10]
 
 "You won. But at what cost?"
 
@@ -1127,7 +1127,7 @@ You won with a principled AI safety platform—something experts said was imposs
 
 Your victory speech emphasizes responsibility, caution, and international cooperation.
 
-**TWO YEARS LATER...**
+[TWO YEARS LATER...]
 
 Progress has been slower. Much slower. You've faced resistance from industry, from foreign competitors, from your own party.
 
@@ -1139,7 +1139,7 @@ It's not the explosive progress some wanted. But it's progress you can control.
 
 You recently met with Maya. "We might have actually pulled it off," she said. "Slow and steady might just save the world."
 
-**HUMANITY SAFETY SCORE: 9/10**
+[HUMANITY SAFETY SCORE: 9/10]
 
 "You won against all odds. Humanity has a chance."
 
@@ -1152,7 +1152,7 @@ You won with a balanced platform, threading the needle between progress and caut
 
 Your victory speech promises pragmatic AI governance.
 
-**TWO YEARS LATER...**
+[TWO YEARS LATER...]
 
 The path hasn't been easy. You've made progress on AI development while building safety institutions.
 
@@ -1164,7 +1164,7 @@ It's not perfect. But it's sustainable.
 
 Maya serves as your Chief of Staff. "We haven't won yet," she reminds you regularly. "But we haven't lost either. That's more than most timelines can say."
 
-**HUMANITY SAFETY SCORE: 6/10**
+[HUMANITY SAFETY SCORE: 6/10]
 
 "You won. The hard work begins now."
 
@@ -1177,7 +1177,7 @@ You won. But the victory feels hollow.
 
 Your speech is triumphant, but Maya's congratulations feel restrained.
 
-**SIX MONTHS LATER...**
+[SIX MONTHS LATER...]
 
 You're president, but IntelliVance owns you.
 
@@ -1189,7 +1189,7 @@ Last week, Elias Voss visited the Oval Office. Not to ask permission—to inform
 
 You won the election. But you lost control.
 
-**HUMANITY SAFETY SCORE: 3/10**
+[HUMANITY SAFETY SCORE: 3/10]
 
 "You won. But you're not in control."
 
@@ -1202,7 +1202,7 @@ You won by the narrowest of margins.
 
 Your victory speech emphasizes unity and the hard work ahead.
 
-**ONE YEAR LATER...**
+[ONE YEAR LATER...]
 
 Every decision is a battle. With such a narrow victory, you have little political capital.
 
@@ -1212,7 +1212,7 @@ But you've used what you have carefully. You've assembled a team of AI safety ex
 
 It's not the sweeping change you hoped for. But you're steering the ship, degree by degree, toward safer waters.
 
-**HUMANITY SAFETY SCORE: 6/10**
+[HUMANITY SAFETY SCORE: 6/10]
 
 "You won by the skin of your teeth. Every day is a new fight."
 
@@ -1229,7 +1229,7 @@ You lost the election. But you kept your principles.
 
 Your concession speech is gracious. You congratulate your opponent and pledge to continue the fight.
 
-**ONE YEAR LATER...**
+[ONE YEAR LATER...]
 
 Your opponent's AI acceleration agenda has led to rapid advances—and growing concerns.
 
@@ -1241,11 +1241,11 @@ You've become the de facto leader of the opposition—and a potential candidate 
 
 You lost the battle. But you might yet win the war.
 
-**HUMANITY SAFETY SCORE: 5/10** (Your opponent's reckless policies, but your movement provides hope)
+[HUMANITY SAFETY SCORE: 5/10] (Your opponent's reckless policies, but your movement provides hope)
 
 "You lost the election. But you kept your soul. The fight continues."
 
-**UNLOCKED: OPPOSITION LEADER MODE (Coming in Loop 2)**
+[UNLOCKED: OPPOSITION LEADER MODE (Coming in Loop 2)]
 
 * [Reflect] -> reflection_screen
 
@@ -1256,7 +1256,7 @@ You lost narrowly. So very narrowly.
 
 Your concession speech acknowledges how close it was. Your supporters are crying, but energized.
 
-**ONE YEAR LATER...**
+[ONE YEAR LATER...]
 
 Your opponent is president, pursuing moderate AI policies—neither as reckless as you feared nor as careful as you hoped.
 
@@ -1268,7 +1268,7 @@ The next election is three years away. You haven't decided if you'll run again.
 
 But you changed something. That matters.
 
-**HUMANITY SAFETY SCORE: 7/10** (Your campaign's influence moderated the worst outcomes)
+[HUMANITY SAFETY SCORE: 7/10] (Your campaign's influence moderated the worst outcomes)
 
 "You lost. But you changed the conversation."
 
@@ -1281,7 +1281,7 @@ You lost narrowly in a painful, contested result.
 
 Your concession speech is brief, your voice tight with frustration.
 
-**ONE YEAR LATER...**
+[ONE YEAR LATER...]
 
 Your opponent is president, and their AI policies are aggressive—perhaps even reckless.
 
@@ -1291,7 +1291,7 @@ Now you watch from the sidelines as decisions you opposed reshape the world.
 
 It's hard not to think about what might have been.
 
-**HUMANITY SAFETY SCORE: 4/10** (Your opponent's policies carry significant risks)
+[HUMANITY SAFETY SCORE: 4/10] (Your opponent's policies carry significant risks)
 
 "You came so close. The narrow defeat stings most of all."
 
@@ -1304,7 +1304,7 @@ You lost decisively.
 
 Your concession speech is brief. The ballroom empties quickly.
 
-**ONE YEAR LATER...**
+[ONE YEAR LATER...]
 
 Your opponent has implemented their AI agenda aggressively.
 
@@ -1315,7 +1315,7 @@ Your campaign is remembered as a cautionary tale—or not remembered at all.
 
 You've mostly withdrawn from public life. The future is being shaped by others now.
 
-**HUMANITY SAFETY SCORE: 4/10**
+[HUMANITY SAFETY SCORE: 4/10]
 
 "You lost. Your message never connected."
 
@@ -1332,13 +1332,13 @@ They played you. Used you as leverage in negotiations with your opponent, then d
 
 Your concession speech is bitter.
 
-**ONE YEAR LATER...**
+[ONE YEAR LATER...]
 
 You've been politically exiled. The deals you made haunt you.
 
 Your opponent is president. IntelliVance got what they wanted. You're a footnote.
 
-**HUMANITY SAFETY SCORE: 3/10**
+[HUMANITY SAFETY SCORE: 3/10]
 
 "You lost. And you sold out for nothing."
 
@@ -1351,7 +1351,7 @@ Your opponent is president. IntelliVance got what they wanted. You're a footnote
 === reflection_screen ===
 #CLEAR
 
-**REFLECTION**
+[REFLECTION]
 
 Your platform:
 • {promise_slot_1}
@@ -1368,7 +1368,7 @@ Key decisions:
 {crisis_handled_well: • Handled crisis effectively}
 • Final stretch: {final_compromise}
 
-**WHAT IF?**
+[WHAT IF?]
 
 {not (promise_slot_1 == "safety" || promise_slot_2 == "safety" || promise_slot_3 == "safety"): • A safety-first platform is hardest to win with—but leads to the best outcomes for humanity.}
 {not (promise_slot_1 == "acceleration" && promise_slot_2 == "acceleration"): • Double acceleration promises make winning easy—but lead to loss of control.}
@@ -1376,12 +1376,12 @@ Key decisions:
 {integrity_score < 5: • Higher integrity scores unlock better endings, even in defeat.}
 • Multiple winning combinations exist—some compatible with safety, some not.
 
-**AI ALIGNMENT CONCEPTS YOU EXPERIENCED:**
+[AI ALIGNMENT CONCEPTS YOU EXPERIENCED:]
 
-• **Instrumental Convergence**: Even AIs with different goals tend to seek power and resources
-• **Alignment Problem**: Creating AI that actually does what we want is extremely difficult
-• **Races to the Bottom**: Competition can pressure everyone toward dangerous shortcuts
-• **Principal-Agent Problem**: Once AI is more capable, who's really in control?
+• [Instrumental Convergence]: Even AIs with different goals tend to seek power and resources
+• [Alignment Problem]: Creating AI that actually does what we want is extremely difficult
+• [Races to the Bottom]: Competition can pressure everyone toward dangerous shortcuts
+• [Principal-Agent Problem]: Once AI is more capable, who's really in control?
 
 * [Play Again] -> restart
 * [Continue to Loop 2] -> loop_2_teaser
@@ -1393,7 +1393,7 @@ Key decisions:
 === loop_2_teaser ===
 #CLEAR
 
-**COMING SOON: LOOP 2**
+[COMING SOON: LOOP 2]
 
 "Policy Decision Loop"
 
@@ -1401,7 +1401,7 @@ Now that you understand the campaign... what happens when you're actually in pow
 
 In Loop 2, you'll govern as President (or lead the opposition) through escalating AI crises.
 
-**Or play Loop 1 again and try different combinations...**
+[Or play Loop 1 again and try different combinations...]
 
 * [Play Loop 1 Again] -> restart
 
